@@ -1,12 +1,12 @@
-# Namespace: Subtract
+# Namespace: Subtraction
 
-[@libs/arithmetic](../wiki/@libs.arithmetic).Subtract
+[@libs/arithmetic](../wiki/@libs.arithmetic).Subtraction
 
 ## Table of contents
 
 ### Functions
 
-- [sub](../wiki/@libs.arithmetic.Subtract#sub)
+- [sub](../wiki/@libs.arithmetic.Subtraction#sub)
 
 ## Functions
 
@@ -52,4 +52,4 @@ sub(1, 3);
 
 #### Defined in
 
-[sub.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/arithmetic/src/sub.ts#L22)
+[sub.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/arithmetic/src/sub.ts#L22)

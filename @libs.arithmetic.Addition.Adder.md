@@ -38,7 +38,7 @@ Creates an instance of Adder.
 
 #### Defined in
 
-[add.ts:30](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/arithmetic/src/add.ts#L30)
+[add.ts:30](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/arithmetic/src/add.ts#L30)
 
 ## Properties
 
@@ -50,7 +50,7 @@ The first number.
 
 #### Defined in
 
-[add.ts:30](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/arithmetic/src/add.ts#L30)
+[add.ts:30](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/arithmetic/src/add.ts#L30)
 
 ## Methods
 
@@ -81,4 +81,4 @@ new Adder(1).add(1);
 
 #### Defined in
 
-[add.ts:42](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/arithmetic/src/add.ts#L42)
+[add.ts:42](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/arithmetic/src/add.ts#L42)

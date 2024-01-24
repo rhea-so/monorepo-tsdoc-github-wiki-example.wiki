@@ -55,7 +55,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L35)
+[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L35)
 
 ## Properties
 
@@ -80,7 +80,7 @@ console.log(calc.value); // 0
 
 #### Defined in
 
-[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L18)
+[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L18)
 
 ## Methods
 
@@ -102,7 +102,7 @@ Adds a number to the calculator.
 
 **`Method`**
 
-add
+add [@libs/arithmetic!Addition~add](../wiki/@libs.arithmetic.Addition#add)
 
 **`Example`**
 
@@ -114,7 +114,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:51](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L51)
+[calculator.ts:51](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L51)
 
 ___
 
@@ -136,7 +136,7 @@ Divides the calculator by a number.
 
 **`Method`**
 
-div
+div [@libs/arithmetic!Division~div](../wiki/@libs.arithmetic.Division#div)
 
 **`Example`**
 
@@ -156,7 +156,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator.ts:111](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L111)
+[calculator.ts:111](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L111)
 
 ___
 
@@ -178,7 +178,7 @@ Multiplies the calculator by a number.
 
 **`Method`**
 
-mul
+mul [@libs/arithmetic!Multiplication~mul](../wiki/@libs.arithmetic.Multiplication#mul)
 
 **`Example`**
 
@@ -198,7 +198,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator.ts:89](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L89)
+[calculator.ts:89](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L89)
 
 ___
 
@@ -220,7 +220,7 @@ Subtracts a number from the calculator.
 
 **`Method`**
 
-sub
+sub [@libs/arithmetic!Subtraction~sub](../wiki/@libs.arithmetic.Subtraction#sub)
 
 **`Example`**
 
@@ -232,4 +232,4 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/calculator.ts#L67)
+[calculator.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ddcfe49/libs/calculator/src/calculator.ts#L67)
