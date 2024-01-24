@@ -52,4 +52,4 @@ mul(1, -3);
 
 #### Defined in
 
-[mul.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/arithmetic/src/mul.ts#L22)
+[mul.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/arithmetic/src/mul.ts#L22)

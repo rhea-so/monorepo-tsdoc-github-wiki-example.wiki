@@ -20,6 +20,7 @@ Calculator class for basic arithmetic operations.
 - [div](../wiki/@libs.calculator.Calculator#div)
 - [mul](../wiki/@libs.calculator.Calculator#mul)
 - [sub](../wiki/@libs.calculator.Calculator#sub)
+- [test](../wiki/@libs.calculator.Calculator#test)
 
 ## Constructors
 
@@ -55,7 +56,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:19](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L19)
+[calculator.ts:19](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L19)
 
 ## Properties
 
@@ -67,7 +68,7 @@ The current value of the calculator.
 
 #### Defined in
 
-[calculator.ts:4](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L4)
+[calculator.ts:4](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L4)
 
 ## Methods
 
@@ -98,7 +99,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:37](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L37)
+[calculator.ts:37](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L37)
 
 ___
 
@@ -137,7 +138,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator.ts:94](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L94)
+[calculator.ts:94](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L94)
 
 ___
 
@@ -176,7 +177,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator.ts:73](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L73)
+[calculator.ts:73](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L73)
 
 ___
 
@@ -207,4 +208,33 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L52)
+[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L52)
+
+___
+
+### test
+
+▸ **test**(`input`): `void`
+
+Tests the calculator.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `input` | [`TestInput`](../wiki/@libs.calculator.TestInput) | The input for the test. |
+
+#### Returns
+
+`void`
+
+**`Example`**
+
+```typescript
+const calc = new Calculator();
+calc.test({ value: 1 });
+```
+
+#### Defined in
+
+[calculator.ts:106](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/e4d2691/libs/calculator/src/calculator.ts#L106)
