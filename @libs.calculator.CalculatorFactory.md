@@ -62,4 +62,4 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[factory/calculator-factory.ts:25](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/factory/calculator-factory.ts#L25)
+[factory/calculator-factory.ts:25](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/eef2ca8/libs/calculator/src/factory/calculator-factory.ts#L25)
