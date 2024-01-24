@@ -52,4 +52,4 @@ sub(1, 3);
 
 #### Defined in
 
-[sub.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/arithmetic/src/sub.ts#L22)
+[sub.ts:22](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/arithmetic/src/sub.ts#L22)

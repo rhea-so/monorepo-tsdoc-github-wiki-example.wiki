@@ -49,4 +49,4 @@ add(3, 1);
 
 #### Defined in
 
-[add.ts:17](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/arithmetic/src/add.ts#L17)
+[add.ts:17](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/arithmetic/src/add.ts#L17)

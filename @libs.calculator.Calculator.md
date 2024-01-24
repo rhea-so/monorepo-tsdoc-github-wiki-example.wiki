@@ -55,7 +55,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L35)
+[calculator.ts:19](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L19)
 
 ## Properties
 
@@ -65,22 +65,9 @@ console.log(calc.value); // 1
 
 The current value of the calculator.
 
-**`Default`**
-
-```ts
-0
-```
-
-**`Example`**
-
-```typescript
-const calc = new Calculator();
-console.log(calc.value); // 0
-```
-
 #### Defined in
 
-[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L18)
+[calculator.ts:4](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L4)
 
 ## Methods
 
@@ -101,10 +88,6 @@ Adds a number to the calculator.  \
 
 `void`
 
-**`Method`**
-
-add
-
 **`Example`**
 
 ```typescript
@@ -115,7 +98,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L52)
+[calculator.ts:37](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L37)
 
 ___
 
@@ -136,10 +119,6 @@ Divides the calculator by a number.  \
 
 `void`
 
-**`Method`**
-
-div
-
 **`Example`**
 
 ```typescript
@@ -158,7 +137,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator.ts:115](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L115)
+[calculator.ts:94](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L94)
 
 ___
 
@@ -179,10 +158,6 @@ Multiplies the calculator by a number.  \
 
 `void`
 
-**`Method`**
-
-mul
-
 **`Example`**
 
 ```typescript
@@ -201,7 +176,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator.ts:92](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L92)
+[calculator.ts:73](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L73)
 
 ___
 
@@ -222,10 +197,6 @@ Subtracts a number from the calculator.  \
 
 `void`
 
-**`Method`**
-
-sub
-
 **`Example`**
 
 ```typescript
@@ -236,4 +207,4 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator.ts:69](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L69)
+[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/77c162e/libs/calculator/src/calculator.ts#L52)
