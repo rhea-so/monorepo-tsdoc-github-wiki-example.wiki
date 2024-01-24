@@ -7,3 +7,10 @@
 
 - [@libs/arithmetic](../wiki/@libs.arithmetic)
 - [@libs/calculator](../wiki/@libs.calculator)
+
+### Namespaces
+
+- [Addition](../wiki/@libs.arithmetic.Addition)
+- [Division](../wiki/@libs.arithmetic.Division)
+- [Multiplication](../wiki/@libs.arithmetic.Multiplication)
+- [Subtract](../wiki/@libs.arithmetic.Subtract)

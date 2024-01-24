@@ -55,7 +55,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L35)
+[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L35)
 
 ## Properties
 
@@ -80,7 +80,7 @@ console.log(calc.value); // 0
 
 #### Defined in
 
-[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L18)
+[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L18)
 
 ## Methods
 
@@ -114,7 +114,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:51](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L51)
+[calculator.ts:51](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L51)
 
 ___
 
@@ -156,7 +156,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator.ts:111](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L111)
+[calculator.ts:111](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L111)
 
 ___
 
@@ -198,7 +198,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator.ts:89](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L89)
+[calculator.ts:89](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L89)
 
 ___
 
@@ -232,4 +232,4 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/calculator/src/calculator.ts#L67)
+[calculator.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/aa2a5ee/libs/calculator/src/calculator.ts#L67)
