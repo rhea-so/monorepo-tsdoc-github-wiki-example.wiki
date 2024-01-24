@@ -48,7 +48,7 @@ add(3, 1);
 
 #### Defined in
 
-[arithmetic.ts:17](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/711977c/libs/arithmetic/src/arithmetic.ts#L17)
+[arithmetic.ts:17](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/arithmetic/src/arithmetic.ts#L17)
 
 ___
 
@@ -94,7 +94,7 @@ div(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:92](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/711977c/libs/arithmetic/src/arithmetic.ts#L92)
+[arithmetic.ts:92](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/arithmetic/src/arithmetic.ts#L92)
 
 ___
 
@@ -140,7 +140,7 @@ mul(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/711977c/libs/arithmetic/src/arithmetic.ts#L67)
+[arithmetic.ts:67](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/arithmetic/src/arithmetic.ts#L67)
 
 ___
 
@@ -186,4 +186,4 @@ sub(1, 3);
 
 #### Defined in
 
-[arithmetic.ts:42](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/711977c/libs/arithmetic/src/arithmetic.ts#L42)
+[arithmetic.ts:42](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/13f5003/libs/arithmetic/src/arithmetic.ts#L42)
