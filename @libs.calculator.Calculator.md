@@ -55,7 +55,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L35)
+[calculator.ts:35](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L35)
 
 ## Properties
 
@@ -80,7 +80,7 @@ console.log(calc.value); // 0
 
 #### Defined in
 
-[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L18)
+[calculator.ts:18](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L18)
 
 ## Methods
 
@@ -88,7 +88,7 @@ console.log(calc.value); // 0
 
 ▸ **add**(`x`): `void`
 
-Adds a number to the calculator.
+Adds a number to the calculator.  \
 [@libs/arithmetic!Addition~add](../wiki/@libs.arithmetic.Addition#add) is used to add the number.
 
 #### Parameters
@@ -115,7 +115,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L52)
+[calculator.ts:52](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L52)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 ▸ **div**(`x`): `void`
 
-Divides the calculator by a number.
+Divides the calculator by a number.  \
 [@libs/arithmetic!Division~div](../wiki/@libs.arithmetic.Division#div) is used to divide the calculator.
 
 #### Parameters
@@ -158,7 +158,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator.ts:115](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L115)
+[calculator.ts:115](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L115)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 ▸ **mul**(`x`): `void`
 
-Multiplies the calculator by a number.
+Multiplies the calculator by a number.  \
 [@libs/arithmetic!Multiplication~mul](../wiki/@libs.arithmetic.Multiplication#mul) is used to multiply the calculator.
 
 #### Parameters
@@ -201,7 +201,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator.ts:92](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L92)
+[calculator.ts:92](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L92)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 ▸ **sub**(`x`): `void`
 
-Subtracts a number from the calculator.
+Subtracts a number from the calculator.  \
 [@libs/arithmetic!Subtraction~sub](../wiki/@libs.arithmetic.Subtraction#sub) is used to subtract the number.
 
 #### Parameters
@@ -236,4 +236,4 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator.ts:69](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce3feef/libs/calculator/src/calculator.ts#L69)
+[calculator.ts:69](https://github.com/rhea-so/monorepo-tsdoc-github-wiki-example/blob/ce1a1f9/libs/calculator/src/calculator.ts#L69)
